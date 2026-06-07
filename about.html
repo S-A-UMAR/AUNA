@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — AUNA Digital Agency</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Learn about AUNA Digital Agency — a team of designers, engineers, and digital creators building modern products for startups.">
+  <meta name="keywords" content="about auna digital agency, web dev team, nigeria software agency, ui designers engineers, digital agency team">
+  <meta name="author" content="AUNA Digital Agency">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="app-header" id="app-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="AUNA Digital Agency Home">
+        <img src="assets/images/logo.png" alt="" class="logo-img">
+        A . U . N . A
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="contact.html" class="btn btn-secondary btn-sm" id="nav-cta-btn">Start Project</a>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="portfolio.html" class="nav-link">Portfolio</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top: 1.5rem;">Start Project</a>
+  </div>
+
+  <div class="view-container">
+    <section class="view-section" id="about">
+      <div class="container" style="padding-top: 3rem;">
+        <span class="section-label">Who We Are</span>
+        <h1 class="section-title reveal">A Team of Designers and Developers Building Modern Digital Products.</h1>
+        <p class="section-desc reveal">We are programmers, software engineers, design researchers, and digital creators united by a drive to construct clean, stable tech assets.</p>
+
+        <!-- Mission / Vision -->
+        <div class="grid-2 reveal" style="margin-bottom: 5rem;">
+          <div class="card-glow">
+            <span class="text-primary mono">// MISSION_STATEMENT</span>
+            <h3 style="margin-top: 0.5rem; margin-bottom: 1rem;">Our Mission</h3>
+            <p style="color: var(--color-text-secondary); margin: 0;">To eliminate generic, slow templates from the web by engineering highly custom, accessible, and fast-loading web applications that yield clear commercial value.</p>
+          </div>
+          <div class="card-glow">
+            <span class="text-primary mono">// VISION_STATEMENT</span>
+            <h3 style="margin-top: 0.5rem; margin-bottom: 1rem;">Our Vision</h3>
+            <p style="color: var(--color-text-secondary); margin: 0;">To become the primary design and technology development partner for startups globally, matching pixel-perfect UI with developer integrity.</p>
+          </div>
+        </div>
+
+        <!-- Team members -->
+        <span class="section-label">Specialists</span>
+        <h2 class="section-title reveal">Team Members</h2>
+        <p class="section-desc reveal">Click on any team member below to view their active git logs and developer commit profiles in the CLI terminal widget.</p>
+        
+        <div class="team-grid reveal" style="margin-bottom: 4rem;">
+          <!-- Umar -->
+          <div class="team-member" onclick="showTeamBio('Umar')">
+            <div class="team-avatar">U</div>
+            <h3 class="team-name">Umar S.A.</h3>
+            <div class="team-role">Lead Software Engineer</div>
+            <p class="team-bio-peek">Specializes in wireframe projection math, canvas mechanics, and CSS animations.</p>
+          </div>
+
+          <!-- Sarah -->
+          <div class="team-member" onclick="showTeamBio('Sarah')">
+            <div class="team-avatar">S</div>
+            <h3 class="team-name">Sarah O.</h3>
+            <div class="team-role">Senior UI/UX Designer</div>
+            <p class="team-bio-peek">Expert in design layouts, OKLCH HSL tokens, and accessible contrast patterns.</p>
+          </div>
+
+          <!-- David -->
+          <div class="team-member" onclick="showTeamBio('David')">
+            <div class="team-avatar">D</div>
+            <h3 class="team-name">David K.</h3>
+            <div class="team-role">Backend Engineer</div>
+            <p class="team-bio-peek">Designs Django architectures, REST controllers, and optimized databases.</p>
+          </div>
+        </div>
+
+        <!-- Values -->
+        <span class="section-label">Values</span>
+        <h2 class="section-title reveal">What Drives Us</h2>
+        <div class="grid-3" style="margin-bottom: 4rem;">
+          <div class="card-glow reveal">
+            <div class="text-primary mono" style="font-size: 1.5rem; margin-bottom: 1rem;">[01]</div>
+            <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">Precision</h3>
+            <p style="color: var(--color-text-secondary); font-size: 0.95rem;">Every pixel, every API route, every database index is deliberate. We treat code as craft.</p>
+          </div>
+          
+          <div class="card-glow reveal delay-100">
+            <div class="text-primary mono" style="font-size: 1.5rem; margin-bottom: 1rem;">[02]</div>
+            <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">Transparency</h3>
+            <p style="color: var(--color-text-secondary); font-size: 0.95rem;">We provide regular milestone updates, documented design decisions, and open communication at every project stage.</p>
+          </div>
+          
+          <div class="card-glow reveal delay-200">
+            <div class="text-primary mono" style="font-size: 1.5rem; margin-bottom: 1rem;">[03]</div>
+            <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">Impact</h3>
+            <p style="color: var(--color-text-secondary); font-size: 0.95rem;">We measure success by the commercial results our work delivers — not just beautiful code and pixel-perfect UIs.</p>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="cta-section">
+          <div class="grid-background"></div>
+          <div class="container text-center reveal" style="position: relative; z-index: 10;">
+            <h2 class="section-title" style="margin-inline: auto;">Work With the AUNA Team</h2>
+            <p class="section-desc" style="margin-inline: auto; margin-bottom: 2.5rem;">We take on a limited number of client projects each quarter to maintain quality. Reach out early.</p>
+            <a href="contact.html" class="btn btn-primary btn-lg">Start a Conversation</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </div>
+
+
+  <!-- Terminal Widget -->
+  <div class="terminal-widget" id="terminal-widget" role="complementary" aria-label="Developer Interactive Terminal Console">
+    <div class="terminal-header" id="terminal-header">
+      <div class="terminal-title">
+        <span class="terminal-indicator"></span>
+        <span>auna-terminal-zsh</span>
+      </div>
+      <div class="terminal-controls">
+        <div class="terminal-dot active" id="terminal-toggle-dot" title="Toggle Terminal size"></div>
+        <div class="terminal-dot"></div>
+      </div>
+    </div>
+    <div class="terminal-body" id="terminal-body">
+      <div class="terminal-row input-line" id="terminal-input-row">
+        <span class="terminal-prompt">guest@auna:~$</span>
+        <input type="text" id="terminal-input" placeholder="type 'help'..." autocomplete="off" spellcheck="false" aria-label="Terminal Command Input">
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="margin-bottom: 1rem;">
+            <img src="assets/images/logo.png" alt="" class="logo-img">
+            A . U . N . A
+          </a>
+          <p>Designing and programming premium software products for startups and growing companies.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Offerings</h4>
+          <ul>
+            <li><a href="services.html">Web Development</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">Full Stack Apps</a></li>
+            <li><a href="services.html">Brand Identity</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:hello@auna.agency">hello@auna.agency</a></li>
+            <li><a href="https://wa.me/2348000000000" target="_blank">WhatsApp</a></li>
+            <li><a href="contact.html">Abuja, Nigeria</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <span>&copy; 2026 AUNA Digital Agency. All rights reserved.</span>
+        <div class="footer-socials">
+          <a href="https://github.com" target="_blank" aria-label="AUNA GitHub Profile">GitHub</a>
+          <a href="https://twitter.com" target="_blank" aria-label="AUNA Twitter Profile">Twitter</a>
+          <a href="https://linkedin.com" target="_blank" aria-label="AUNA LinkedIn Profile">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/canvas3d.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

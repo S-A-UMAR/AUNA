@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — AUNA Digital Agency</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Start your project with AUNA Digital Agency. Use our interactive cost estimator or send a brief to begin a conversation about your idea.">
+  <meta name="keywords" content="contact digital agency, hire web developer, get project quote, ui ux design inquiry, auna agency contact">
+  <meta name="author" content="AUNA Digital Agency">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="app-header" id="app-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="AUNA Digital Agency Home">
+        <img src="assets/images/logo.png" alt="" class="logo-img">
+        A . U . N . A
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="contact.html" class="btn btn-secondary btn-sm" id="nav-cta-btn">Start Project</a>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="portfolio.html" class="nav-link">Portfolio</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top: 1.5rem;">Start Project</a>
+  </div>
+
+  <div class="view-container">
+    <section class="view-section" id="contact">
+      <div class="container" style="padding-top: 3rem;">
+        <span class="section-label">Get In Touch</span>
+        <h1 class="section-title reveal">Let's Build Something.</h1>
+        <p class="section-desc reveal">Fill out the contact details below, or use the interactive budget estimator to calculate approximate project costs.</p>
+
+        <div class="contact-wrapper reveal">
+          <!-- Info Column -->
+          <div class="contact-info">
+            <div class="contact-method-card">
+              <div class="contact-method-icon">✉</div>
+              <div class="contact-method-details">
+                <h4>Email Us</h4>
+                <p><a href="mailto:hello@auna.agency">hello@auna.agency</a></p>
+              </div>
+            </div>
+
+            <div class="contact-method-card">
+              <div class="contact-method-icon">📱</div>
+              <div class="contact-method-details">
+                <h4>WhatsApp Chat</h4>
+                <p><a href="https://wa.me/2348000000000" target="_blank">+234 (80) 0000 0000</a></p>
+              </div>
+            </div>
+
+            <div class="contact-method-card">
+              <div class="contact-method-icon">📍</div>
+              <div class="contact-method-details">
+                <h4>Our Location</h4>
+                <p>Abuja, Nigeria</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form + Calculator Column -->
+          <div class="contact-form-box">
+            <!-- Estimator Panel -->
+            <div class="estimator-panel">
+              <div class="estimator-title">
+                <span>Scope Cost Estimator</span>
+                <span class="mono" style="font-size: 0.75rem;">Interactive CLI</span>
+              </div>
+              
+              <!-- Checkboxes for services -->
+              <div class="estimator-options">
+                <label class="estimate-checkbox-label">
+                  <input type="checkbox" class="estimator-service-cb" value="Web Development" data-price="1500" checked>
+                  Web Dev ($1.5k)
+                </label>
+                <label class="estimate-checkbox-label">
+                  <input type="checkbox" class="estimator-service-cb" value="UI/UX Design" data-price="1000" checked>
+                  UI/UX Design ($1k)
+                </label>
+                <label class="estimate-checkbox-label">
+                  <input type="checkbox" class="estimator-service-cb" value="Full Stack Apps" data-price="2500">
+                  Full-Stack ($2.5k)
+                </label>
+                <label class="estimate-checkbox-label">
+                  <input type="checkbox" class="estimator-service-cb" value="Brand Identity" data-price="800">
+                  Branding ($800)
+                </label>
+              </div>
+
+              <!-- Page Count Slider -->
+              <div class="range-slider-wrapper">
+                <div class="range-slider-header">
+                  <span>Scope (Pages / Screens):</span>
+                  <span id="estimator-pages-val">5</span>
+                </div>
+                <input type="range" class="estimator-slider" id="estimator-pages" min="1" max="30" value="5">
+              </div>
+
+              <!-- Urgency Slider -->
+              <div class="range-slider-wrapper">
+                <div class="range-slider-header">
+                  <span>Urgency Timeline:</span>
+                  <span id="estimator-urgency-val">Standard (4-6 weeks)</span>
+                </div>
+                <input type="range" class="estimator-slider" id="estimator-urgency" min="1" max="3" value="1">
+              </div>
+
+              <!-- Total Estimate Display -->
+              <div class="estimate-total-bar">
+                <div class="estimate-total-label">Estimated Range:</div>
+                <div class="estimate-total-value" id="estimate-total-val">$3,250 - $4,380</div>
+              </div>
+            </div>
+
+            <!-- Standard HTML Form -->
+            <form action="#" method="POST" id="lead-form" onsubmit="event.preventDefault(); alert('Lead query successfully simulated! (Django lead routing goes here).');">
+              <div class="form-group">
+                <label for="contact-name">Name *</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="e.g. John Doe" required autocomplete="name">
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email Address *</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="e.g. john@company.com" required autocomplete="email">
+              </div>
+
+              <div class="form-group">
+                <label for="contact-business">Business Name</label>
+                <input type="text" id="contact-business" class="form-input" placeholder="e.g. Acme Corp" autocomplete="organization">
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Project Description &amp; Scope *</label>
+                <textarea id="contact-message" class="form-input" rows="5" required placeholder="Write a short summary about what you want to build..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Send Project Brief</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+  <!-- Terminal Widget -->
+  <div class="terminal-widget" id="terminal-widget" role="complementary" aria-label="Developer Interactive Terminal Console">
+    <div class="terminal-header" id="terminal-header">
+      <div class="terminal-title">
+        <span class="terminal-indicator"></span>
+        <span>auna-terminal-zsh</span>
+      </div>
+      <div class="terminal-controls">
+        <div class="terminal-dot active" id="terminal-toggle-dot" title="Toggle Terminal size"></div>
+        <div class="terminal-dot"></div>
+      </div>
+    </div>
+    <div class="terminal-body" id="terminal-body">
+      <div class="terminal-row input-line" id="terminal-input-row">
+        <span class="terminal-prompt">guest@auna:~$</span>
+        <input type="text" id="terminal-input" placeholder="type 'help'..." autocomplete="off" spellcheck="false" aria-label="Terminal Command Input">
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="margin-bottom: 1rem;">
+            <img src="assets/images/logo.png" alt="" class="logo-img">
+            A . U . N . A
+          </a>
+          <p>Designing and programming premium software products for startups and growing companies.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Offerings</h4>
+          <ul>
+            <li><a href="services.html">Web Development</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">Full Stack Apps</a></li>
+            <li><a href="services.html">Brand Identity</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:hello@auna.agency">hello@auna.agency</a></li>
+            <li><a href="https://wa.me/2348000000000" target="_blank">WhatsApp</a></li>
+            <li><a href="contact.html">Abuja, Nigeria</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <span>&copy; 2026 AUNA Digital Agency. All rights reserved.</span>
+        <div class="footer-socials">
+          <a href="https://github.com" target="_blank" aria-label="AUNA GitHub Profile">GitHub</a>
+          <a href="https://twitter.com" target="_blank" aria-label="AUNA Twitter Profile">Twitter</a>
+          <a href="https://linkedin.com" target="_blank" aria-label="AUNA LinkedIn Profile">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/canvas3d.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

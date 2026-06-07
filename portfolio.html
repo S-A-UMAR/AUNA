@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — AUNA Digital Agency</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Browse AUNA's featured case studies: fintech platforms, AI SaaS landing pages, e-commerce stores, and crypto analytics dashboards.">
+  <meta name="keywords" content="digital agency portfolio, web development case studies, ui ux design work, full stack projects, nigeria agency">
+  <meta name="author" content="AUNA Digital Agency">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="app-header" id="app-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="AUNA Digital Agency Home">
+        <img src="assets/images/logo.png" alt="" class="logo-img">
+        A . U . N . A
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link active">Portfolio</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="contact.html" class="btn btn-secondary btn-sm" id="nav-cta-btn">Start Project</a>
+      </div>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="portfolio.html" class="nav-link">Portfolio</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top: 1.5rem;">Start Project</a>
+  </div>
+
+  <div class="view-container">
+    <section class="view-section" id="portfolio">
+      <div class="container" style="padding-top: 3rem;">
+        <span class="section-label">Case Studies</span>
+        <h1 class="section-title reveal">Featured Case Studies</h1>
+        <p class="section-desc reveal">Examine detailed records of how AUNA has engineered and designed digital answers for our client base.</p>
+
+        <div class="portfolio-grid">
+          <!-- Project 1 -->
+          <div class="portfolio-card reveal" data-project="apex-fintech">
+            <div class="portfolio-image">
+              <canvas class="project-canvas" data-style="fintech"></canvas>
+            </div>
+            <div class="portfolio-info">
+              <div class="portfolio-meta">
+                <span>Apex Capital Inc.</span>
+                <span>Full Stack Dev</span>
+              </div>
+              <h3>Apex Fintech Platform</h3>
+              <p>A secure investment tracking client panel displaying real-time distributions with custom charts.</p>
+              <span class="portfolio-btn">
+                View Project
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="portfolio-card reveal delay-100" data-project="sora-saas">
+            <div class="portfolio-image">
+              <canvas class="project-canvas" data-style="ai"></canvas>
+            </div>
+            <div class="portfolio-info">
+              <div class="portfolio-meta">
+                <span>Sora Labs</span>
+                <span>Web Dev &amp; UI/UX</span>
+              </div>
+              <h3>Sora AI SaaS Landing Page</h3>
+              <p>A responsive landing experience engineered with modern scroll visual transitions to capture high signup rates.</p>
+              <span class="portfolio-btn">
+                View Project
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="portfolio-card reveal" data-project="zephyr-ecommerce">
+            <div class="portfolio-image">
+              <canvas class="project-canvas" data-style="retail"></canvas>
+            </div>
+            <div class="portfolio-info">
+              <div class="portfolio-meta">
+                <span>Zephyr Apparel</span>
+                <span>Web Dev &amp; Branding</span>
+              </div>
+              <h3>Zephyr Fashion Store</h3>
+              <p>A premium retail store designed with clean layouts, custom carousels, and highly streamlined payment processing flows.</p>
+              <span class="portfolio-btn">
+                View Project
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="portfolio-card reveal delay-100" data-project="nova-crypto">
+            <div class="portfolio-image">
+              <canvas class="project-canvas" data-style="crypto"></canvas>
+            </div>
+            <div class="portfolio-info">
+              <div class="portfolio-meta">
+                <span>Nova Protocol</span>
+                <span>UI/UX Design</span>
+              </div>
+              <h3>Nova Crypto Analytics</h3>
+              <p>An intuitive visual concept framework for an asset dashboard, highlighting token movements on dense layouts.</p>
+              <span class="portfolio-btn">
+                View Project
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+  <!-- Terminal Widget -->
+  <div class="terminal-widget" id="terminal-widget" role="complementary" aria-label="Developer Interactive Terminal Console">
+    <div class="terminal-header" id="terminal-header">
+      <div class="terminal-title">
+        <span class="terminal-indicator"></span>
+        <span>auna-terminal-zsh</span>
+      </div>
+      <div class="terminal-controls">
+        <div class="terminal-dot active" id="terminal-toggle-dot" title="Toggle Terminal size"></div>
+        <div class="terminal-dot"></div>
+      </div>
+    </div>
+    <div class="terminal-body" id="terminal-body">
+      <div class="terminal-row input-line" id="terminal-input-row">
+        <span class="terminal-prompt">guest@auna:~$</span>
+        <input type="text" id="terminal-input" placeholder="type 'help'..." autocomplete="off" spellcheck="false" aria-label="Terminal Command Input">
+      </div>
+    </div>
+  </div>
+
+  <!-- Case Study Drawer Modal -->
+  <div class="dialog-overlay" id="dialog-overlay" hidden>
+    <div class="dialog-box" id="dialog-box" hidden role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+      <button class="close-dialog" id="close-dialog" aria-label="Close case study details">✕</button>
+      
+      <div class="dialog-content">
+        <div class="dialog-image">
+          <canvas id="dialog-canvas"></canvas>
+        </div>
+        
+        <div class="dialog-meta" id="dialog-meta">FULL STACK DEVELOPMENT</div>
+        <h2 class="dialog-title" id="dialog-title">Apex Fintech platform</h2>
+        
+        <div class="dialog-grid-info">
+          <div class="dialog-info-item">
+            <span>Industry</span>
+            <p id="dialog-industry">Wealth Management</p>
+          </div>
+          <div class="dialog-info-item">
+            <span>Project Timeline</span>
+            <p id="dialog-timeline">16 Weeks</p>
+          </div>
+          <div class="dialog-info-item">
+            <span>Client Partner</span>
+            <p id="dialog-client">Apex Capital</p>
+          </div>
+          <div class="dialog-info-item">
+            <span>Technologies Used</span>
+            <div class="tech-grid" id="dialog-tech-grid" style="margin-top: 0.25rem;"></div>
+          </div>
+        </div>
+        
+        <div class="dialog-body">
+          <h4>Overview</h4>
+          <p id="dialog-desc"></p>
+          <h4>The Problem</h4>
+          <p id="dialog-problem"></p>
+          <h4>The Solution</h4>
+          <p id="dialog-solution"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="margin-bottom: 1rem;">
+            <img src="assets/images/logo.png" alt="" class="logo-img">
+            A . U . N . A
+          </a>
+          <p>Designing and programming premium software products for startups and growing companies.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Offerings</h4>
+          <ul>
+            <li><a href="services.html">Web Development</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">Full Stack Apps</a></li>
+            <li><a href="services.html">Brand Identity</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:hello@auna.agency">hello@auna.agency</a></li>
+            <li><a href="https://wa.me/2348000000000" target="_blank">WhatsApp</a></li>
+            <li><a href="contact.html">Abuja, Nigeria</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <span>&copy; 2026 AUNA Digital Agency. All rights reserved.</span>
+        <div class="footer-socials">
+          <a href="https://github.com" target="_blank" aria-label="AUNA GitHub Profile">GitHub</a>
+          <a href="https://twitter.com" target="_blank" aria-label="AUNA Twitter Profile">Twitter</a>
+          <a href="https://linkedin.com" target="_blank" aria-label="AUNA LinkedIn Profile">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/canvas3d.js"></script>
+  <script src="assets/js/app.js"></script>
+  
+  <!-- Portfolio canvas drawings -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      drawPortfolioCanvases();
+    });
+
+    function drawPortfolioCanvases() {
+      const canvases = document.querySelectorAll('.project-canvas, #dialog-canvas');
+      canvases.forEach(canvas => {
+        const ctx = canvas.getContext('2d');
+        const style = canvas.dataset.style || 'fintech';
+        const rect = canvas.parentElement.getBoundingClientRect();
+        canvas.width = rect.width || 400;
+        canvas.height = rect.height || 250;
+        const w = canvas.width, h = canvas.height;
+        ctx.fillStyle = '#121816'; ctx.fillRect(0, 0, w, h);
+        ctx.strokeStyle = 'rgba(183, 243, 107, 0.05)'; ctx.lineWidth = 1;
+        const step = 20;
+        for (let x = 0; x < w; x += step) { ctx.beginPath(); ctx.moveTo(x,0); ctx.lineTo(x,h); ctx.stroke(); }
+        for (let y = 0; y < h; y += step) { ctx.beginPath(); ctx.moveTo(0,y); ctx.lineTo(w,y); ctx.stroke(); }
+        ctx.strokeStyle = '#B7F36B'; ctx.lineWidth = 1.5;
+        if (style === 'fintech') {
+          ctx.beginPath(); ctx.moveTo(w*.1,h*.8); ctx.quadraticCurveTo(w*.3,h*.7,w*.4,h*.5); ctx.bezierCurveTo(w*.5,h*.3,w*.6,h*.7,w*.7,h*.3); ctx.lineTo(w*.9,h*.2); ctx.stroke();
+          [{x:w*.1,y:h*.8},{x:w*.4,y:h*.5},{x:w*.7,y:h*.3},{x:w*.9,y:h*.2}].forEach(n => { ctx.fillStyle='#B7F36B'; ctx.beginPath(); ctx.arc(n.x,n.y,4,0,Math.PI*2); ctx.fill(); ctx.strokeStyle='rgba(183,243,107,.3)'; ctx.beginPath(); ctx.arc(n.x,n.y,10,0,Math.PI*2); ctx.stroke(); });
+        } else if (style === 'ai') {
+          ctx.strokeStyle='#B7F36B'; ctx.beginPath(); ctx.arc(w/2,h/2,50,0,Math.PI*2); ctx.stroke();
+          ctx.strokeStyle='rgba(183,243,107,.4)'; ctx.beginPath(); ctx.arc(w/2,h/2,80,0,Math.PI*2); ctx.stroke();
+          ctx.fillStyle='#B7F36B'; ctx.beginPath(); ctx.arc(w/2,h/2,8,0,Math.PI*2); ctx.fill();
+          ctx.strokeStyle='rgba(183,243,107,.2)';
+          for (let a=0;a<Math.PI*2;a+=Math.PI/4) { ctx.beginPath(); ctx.moveTo(w/2,h/2); ctx.lineTo(w/2+Math.cos(a)*120,h/2+Math.sin(a)*120); ctx.stroke(); }
+        } else if (style === 'retail') {
+          ctx.beginPath(); ctx.rect(w*.3,h*.35,w*.4,h*.45); ctx.stroke();
+          ctx.beginPath(); ctx.arc(w*.5,h*.35,w*.1,Math.PI,0); ctx.stroke();
+        } else if (style === 'crypto') {
+          const cx=w/2,cy=h/2,r=60;
+          ctx.beginPath();
+          for (let i=0;i<6;i++) { const a=(i*Math.PI)/3; const x=cx+r*Math.cos(a),y=cy+r*Math.sin(a); i===0?ctx.moveTo(x,y):ctx.lineTo(x,y); }
+          ctx.closePath(); ctx.stroke();
+          ctx.beginPath();
+          for (let i=0;i<6;i++) { const a=(i*Math.PI)/3; ctx.moveTo(cx,cy); ctx.lineTo(cx+r*Math.cos(a),cy+r*Math.sin(a)); }
+          ctx.stroke();
+        }
+      });
+    }
+
+    document.querySelectorAll('.portfolio-card').forEach(card => {
+      card.addEventListener('click', () => {
+        setTimeout(() => {
+          const cardCanvas = card.querySelector('canvas');
+          const dCanvas = document.getElementById('dialog-canvas');
+          if (cardCanvas && dCanvas) { dCanvas.dataset.style = cardCanvas.dataset.style; drawPortfolioCanvases(); }
+        }, 80);
+      });
+    });
+  </script>
+</body>
+</html>

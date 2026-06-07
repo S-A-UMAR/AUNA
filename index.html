@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUNA Digital Agency — Premium Design & Development Partner</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="AUNA is a modern digital agency specializing in premium web development, UI/UX design, full-stack solutions, and digital branding for startups and businesses.">
+  <meta name="keywords" content="digital agency, software engineering, ui/ux design, web development, full stack, django, developer agency, nigeria, abuja">
+  <meta name="author" content="AUNA Digital Agency">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       APP HEADER / NAVIGATION
+       ========================================================================== -->
+  <header class="app-header" id="app-header">
+    <div class="container header-container">
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="AUNA Digital Agency Home">
+        <img src="assets/images/logo.png" alt="" class="logo-img">
+        A . U . N . A
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- CTA -->
+      <div class="header-cta">
+        <a href="contact.html" class="btn btn-secondary btn-sm" id="nav-cta-btn">Start Project</a>
+      </div>
+
+      <!-- Mobile Nav Toggle -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="portfolio.html" class="nav-link">Portfolio</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top: 1.5rem;">Start Project</a>
+  </div>
+
+  <div class="view-container">
+    <section class="view-section" id="home">
+
+      <!-- Section 1: Hero -->
+      <div class="hero-section">
+        <div class="grid-background"></div>
+        <div class="container hero-container">
+          <div class="hero-content reveal">
+            <span class="section-label">AUNA DIGITAL AGENCY</span>
+            <h1 class="hero-title">
+              We Build <span>Digital Experiences</span> That Grow Businesses.
+            </h1>
+            <p class="hero-subheadline">
+              AUNA Digital Agency creates modern websites, user experiences, and custom software solutions for startups and businesses.
+            </p>
+            <div class="hero-ctas">
+              <a href="contact.html" class="btn btn-primary">Start Project</a>
+              <a href="portfolio.html" class="btn btn-secondary">View Work</a>
+            </div>
+          </div>
+          
+          <div class="hero-visual reveal delay-200">
+            <div class="hero-glow-back"></div>
+            <canvas id="hero-canvas" class="hero-canvas"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 2: Trust & Stats -->
+      <div class="stats-section">
+        <div class="container">
+          <div class="stats-grid reveal">
+            <div class="stat-card">
+              <div class="stat-val">15+</div>
+              <div class="stat-lbl">Projects Delivered</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-val">5+</div>
+              <div class="stat-lbl">Team Members</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-val">100%</div>
+              <div class="stat-lbl">Client Focused</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 3: Services Summary -->
+      <div class="services-section">
+        <div class="container">
+          <span class="section-label">Offerings</span>
+          <h2 class="section-title reveal">Our Expertise</h2>
+          <p class="section-desc reveal">We combine modern technologies and clean layouts to ship products users enjoy interacting with.</p>
+          
+          <div class="grid-4">
+            <!-- Service 1 -->
+            <div class="card-glow service-card reveal">
+              <div class="service-card-icon">&lt;/&gt;</div>
+              <h3>Web Development</h3>
+              <p>Custom websites built for performance, accessibility, and high search engine ranking.</p>
+              <div class="service-tech-list">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">JavaScript</span>
+              </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="card-glow service-card reveal delay-100">
+              <div class="service-card-icon">⚡</div>
+              <h3>UI/UX Design</h3>
+              <p>User-centered interfaces, accessible color contrasts, and interactive design systems.</p>
+              <div class="service-tech-list">
+                <span class="tech-badge">Figma</span>
+                <span class="tech-badge">UX Mapping</span>
+                <span class="tech-badge">OKLCH</span>
+              </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="card-glow service-card reveal delay-200">
+              <div class="service-card-icon">⚙️</div>
+              <h3>Full Stack Solutions</h3>
+              <p>Scalable web applications built with stable architectures, optimized APIs, and databases.</p>
+              <div class="service-tech-list">
+                <span class="tech-badge">Django</span>
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">PostgreSQL</span>
+              </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="card-glow service-card reveal delay-300">
+              <div class="service-card-icon">✦</div>
+              <h3>Brand Identity</h3>
+              <p>Futuristic digital branding, custom graphics, spacing systems, and vector logos.</p>
+              <div class="service-tech-list">
+                <span class="tech-badge">Logos</span>
+                <span class="tech-badge">Typography</span>
+                <span class="tech-badge">Guidelines</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 4: Featured Work Grid -->
+      <div class="portfolio-section">
+        <div class="container">
+          <span class="section-label">Case Studies</span>
+          <div class="flex-between" style="margin-bottom: 2rem;">
+            <h2 class="section-title reveal" style="margin: 0;">Featured Projects</h2>
+            <a href="portfolio.html" class="btn btn-secondary reveal">All Work</a>
+          </div>
+          
+          <div class="portfolio-grid">
+            <!-- Project 1 -->
+            <div class="portfolio-card reveal" data-project="apex-fintech">
+              <div class="portfolio-image">
+                <canvas class="project-canvas" data-style="fintech"></canvas>
+              </div>
+              <div class="portfolio-info">
+                <div class="portfolio-meta">
+                  <span>Apex Capital Inc.</span>
+                  <span>Full Stack Dev</span>
+                </div>
+                <h3>Apex Fintech Platform</h3>
+                <p>A high-performance investment dashboard with real-time portfolio allocations and secure API integrations.</p>
+                <span class="portfolio-btn">
+                  View Project
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </span>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="portfolio-card reveal delay-100" data-project="sora-saas">
+              <div class="portfolio-image">
+                <canvas class="project-canvas" data-style="ai"></canvas>
+              </div>
+              <div class="portfolio-info">
+                <div class="portfolio-meta">
+                  <span>Sora Labs</span>
+                  <span>Web Dev & UI/UX</span>
+                </div>
+                <h3>Sora AI SaaS Landing Page</h3>
+                <p>An interactive, animated product landing page designed to optimize high conversion lead generation.</p>
+                <span class="portfolio-btn">
+                  View Project
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 5: Why AUNA -->
+      <div class="why-section">
+        <div class="container">
+          <span class="section-label">AUNA Core</span>
+          <h2 class="section-title reveal">Why Work With Us?</h2>
+          <p class="section-desc reveal">We don't just write code; we partner with you to turn technical capabilities into business multipliers.</p>
+          
+          <div class="grid-3">
+            <div class="card-glow reveal">
+              <div class="text-primary mono" style="font-size: 1.5rem; margin-bottom: 1rem;">[01]</div>
+              <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">Strategy</h3>
+              <p style="color: var(--color-text-secondary); font-size: 0.95rem;">We align on your business targets and user problems before writing a single line of CSS or designing wireframes.</p>
+            </div>
+            
+            <div class="card-glow reveal delay-100">
+              <div class="text-primary mono" style="font-size: 1.5rem; margin-bottom: 1rem;">[02]</div>
+              <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">Design</h3>
+              <p style="color: var(--color-text-secondary); font-size: 0.95rem;">Creating high-fidelity, futuristic interfaces that users find pleasant, intuitive, and extremely responsive.</p>
+            </div>
+            
+            <div class="card-glow reveal delay-200">
+              <div class="text-primary mono" style="font-size: 1.5rem; margin-bottom: 1rem;">[03]</div>
+              <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">Development</h3>
+              <p style="color: var(--color-text-secondary); font-size: 0.95rem;">Building stable, scalable backend products and highly optimized frontends that yield faster loading speed ratios.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 6: Process Timeline -->
+      <div class="process-section">
+        <div class="container">
+          <span class="section-label">Workflow</span>
+          <h2 class="section-title reveal">The Development Process</h2>
+          <p class="section-desc reveal">How we take your product idea from initial discovery calls to public production launch.</p>
+          
+          <div class="process-timeline">
+            <div class="process-item reveal">
+              <div class="process-dot"></div>
+              <div class="process-num">PHASE_01</div>
+              <h3>Discovery</h3>
+              <p>Deep-dive research into user demographics, competitor platforms, technical requirements, and core KPIs.</p>
+            </div>
+            
+            <div class="process-item reveal">
+              <div class="process-dot"></div>
+              <div class="process-num">PHASE_02</div>
+              <h3>Design</h3>
+              <p>Creating interactive design systems, typography guidelines, and high-fidelity mockups for desktop and mobile layouts.</p>
+            </div>
+            
+            <div class="process-item reveal">
+              <div class="process-dot"></div>
+              <div class="process-num">PHASE_03</div>
+              <h3>Development</h3>
+              <p>Translating approved visual interfaces into clean HTML/CSS/JS or Django backend services, adhering to page accessibility specs.</p>
+            </div>
+            
+            <div class="process-item reveal">
+              <div class="process-dot"></div>
+              <div class="process-num">PHASE_04</div>
+              <h3>Launch</h3>
+              <p>Unit testing, speed optimizations, server deployment setup, domain matching, and continuous production monitoring.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 7: Call to Action -->
+      <div class="cta-section">
+        <div class="grid-background"></div>
+        <div class="container text-center reveal" style="position: relative; z-index: 10;">
+          <h2 class="section-title" style="margin-inline: auto;">Ready to Build Something Amazing?</h2>
+          <p class="section-desc" style="margin-inline: auto; margin-bottom: 2.5rem;">Get in touch to talk about your next project, custom software, or design system requirements.</p>
+          <a href="contact.html" class="btn btn-primary btn-lg">Let's Talk</a>
+        </div>
+      </div>
+
+    </section>
+  </div>
+
+
+  <!-- ==========================================================================
+       PERSISTING DEVELOPER CLI TERMINAL WIDGET
+       ========================================================================== -->
+  <div class="terminal-widget" id="terminal-widget" role="complementary" aria-label="Developer Interactive Terminal Console">
+    <!-- Header -->
+    <div class="terminal-header" id="terminal-header">
+      <div class="terminal-title">
+        <span class="terminal-indicator"></span>
+        <span>auna-terminal-zsh</span>
+      </div>
+      <div class="terminal-controls">
+        <div class="terminal-dot active" id="terminal-toggle-dot" title="Toggle Terminal size"></div>
+        <div class="terminal-dot"></div>
+      </div>
+    </div>
+    
+    <!-- Body Log content -->
+    <div class="terminal-body" id="terminal-body">
+      <div class="terminal-row input-line" id="terminal-input-row">
+        <span class="terminal-prompt">guest@auna:~$</span>
+        <input type="text" id="terminal-input" placeholder="type 'help'..." autocomplete="off" spellcheck="false" aria-label="Terminal Command Input">
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ==========================================================================
+       CASE STUDY DRAWER MODAL OVERLAY
+       ========================================================================== -->
+  <div class="dialog-overlay" id="dialog-overlay" hidden>
+    <div class="dialog-box" id="dialog-box" hidden role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+      <button class="close-dialog" id="close-dialog" aria-label="Close case study details">✕</button>
+      
+      <div class="dialog-content">
+        <div class="dialog-image">
+          <canvas id="dialog-canvas"></canvas>
+        </div>
+        
+        <div class="dialog-meta" id="dialog-meta">FULL STACK DEVELOPMENT</div>
+        <h2 class="dialog-title" id="dialog-title">Apex Fintech platform</h2>
+        
+        <div class="dialog-grid-info">
+          <div class="dialog-info-item">
+            <span>Industry</span>
+            <p id="dialog-industry">Wealth Management</p>
+          </div>
+          <div class="dialog-info-item">
+            <span>Project Timeline</span>
+            <p id="dialog-timeline">16 Weeks</p>
+          </div>
+          <div class="dialog-info-item">
+            <span>Client Partner</span>
+            <p id="dialog-client">Apex Capital</p>
+          </div>
+          <div class="dialog-info-item">
+            <span>Technologies Used</span>
+            <div class="tech-grid" id="dialog-tech-grid" style="margin-top: 0.25rem;">
+              <!-- Dynamic badges -->
+            </div>
+          </div>
+        </div>
+        
+        <div class="dialog-body">
+          <h4>Overview</h4>
+          <p id="dialog-desc">Apex Capital needed a high-performance web dashboard to allow retail users to track investments, view portfolio distributions, and execute micro-trades instantly.</p>
+          
+          <h4>The Problem</h4>
+          <p id="dialog-problem">The legacy platforms suffered from slow loading speed, leading to high transaction abandonment levels.</p>
+          
+          <h4>The Solution</h4>
+          <p id="dialog-solution">We rebuilt their database queries and crafted a responsive dashboard UI, reducing latency by 72%.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ==========================================================================
+       APP FOOTER
+       ========================================================================== -->
+  <footer class="app-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="margin-bottom: 1rem;">
+            <img src="assets/images/logo.png" alt="" class="logo-img">
+            A . U . N . A
+          </a>
+          <p>Designing and programming premium software products for startups and growing companies.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Offerings</h4>
+          <ul>
+            <li><a href="services.html">Web Development</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">Full Stack Apps</a></li>
+            <li><a href="services.html">Brand Identity</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:hello@auna.agency">hello@auna.agency</a></li>
+            <li><a href="https://wa.me/2348000000000" target="_blank">WhatsApp</a></li>
+            <li><a href="contact.html">Abuja, Nigeria</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <span>&copy; 2026 AUNA Digital Agency. All rights reserved.</span>
+        <div class="footer-socials">
+          <a href="https://github.com" target="_blank" aria-label="AUNA GitHub Profile">GitHub</a>
+          <a href="https://twitter.com" target="_blank" aria-label="AUNA Twitter Profile">Twitter</a>
+          <a href="https://linkedin.com" target="_blank" aria-label="AUNA LinkedIn Profile">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- App Core JS and Canvas Scripts -->
+  <script src="assets/js/canvas3d.js"></script>
+  <script src="assets/js/app.js"></script>
+  
+  <!-- Mini Script block to draw vector blueprints on cards on load -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      drawPortfolioCanvases();
+    });
+
+    function drawPortfolioCanvases() {
+      const canvases = document.querySelectorAll('.project-canvas, #dialog-canvas');
+      
+      canvases.forEach(canvas => {
+        const ctx = canvas.getContext('2d');
+        const style = canvas.dataset.style || 'fintech';
+        
+        const rect = canvas.parentElement.getBoundingClientRect();
+        canvas.width = rect.width || 400;
+        canvas.height = rect.height || 250;
+        
+        const w = canvas.width;
+        const h = canvas.height;
+        
+        ctx.fillStyle = '#121816';
+        ctx.fillRect(0, 0, w, h);
+        
+        ctx.strokeStyle = 'rgba(183, 243, 107, 0.05)';
+        ctx.lineWidth = 1;
+        const step = 20;
+        for (let x = 0; x < w; x += step) {
+          ctx.beginPath();
+          ctx.moveTo(x, 0);
+          ctx.lineTo(x, h);
+          ctx.stroke();
+        }
+        for (let y = 0; y < h; y += step) {
+          ctx.beginPath();
+          ctx.moveTo(0, y);
+          ctx.lineTo(w, y);
+          ctx.stroke();
+        }
+
+        ctx.strokeStyle = '#B7F36B';
+        ctx.fillStyle = 'rgba(183, 243, 107, 0.05)';
+        ctx.lineWidth = 1.5;
+        
+        if (style === 'fintech') {
+          ctx.beginPath();
+          ctx.moveTo(w * 0.1, h * 0.8);
+          ctx.quadraticCurveTo(w * 0.3, h * 0.7, w * 0.4, h * 0.5);
+          ctx.bezierCurveTo(w * 0.5, h * 0.3, w * 0.6, h * 0.7, w * 0.7, h * 0.3);
+          ctx.lineTo(w * 0.9, h * 0.2);
+          ctx.stroke();
+          
+          const nodes = [
+            {x: w*0.1, y: h*0.8}, {x: w*0.4, y: h*0.5}, 
+            {x: w*0.7, y: h*0.3}, {x: w*0.9, y: h*0.2}
+          ];
+          nodes.forEach(n => {
+            ctx.fillStyle = '#B7F36B';
+            ctx.beginPath();
+            ctx.arc(n.x, n.y, 4, 0, Math.PI * 2);
+            ctx.fill();
+            
+            ctx.strokeStyle = 'rgba(183, 243, 107, 0.3)';
+            ctx.beginPath();
+            ctx.arc(n.x, n.y, 10, 0, Math.PI * 2);
+            ctx.stroke();
+          });
+        } else if (style === 'ai') {
+          ctx.strokeStyle = '#B7F36B';
+          ctx.beginPath();
+          ctx.arc(w/2, h/2, 50, 0, Math.PI * 2);
+          ctx.stroke();
+          
+          ctx.strokeStyle = 'rgba(183, 243, 107, 0.4)';
+          ctx.beginPath();
+          ctx.arc(w/2, h/2, 80, 0, Math.PI * 2);
+          ctx.stroke();
+          
+          ctx.fillStyle = '#B7F36B';
+          ctx.beginPath();
+          ctx.arc(w/2, h/2, 8, 0, Math.PI * 2);
+          ctx.fill();
+          
+          ctx.strokeStyle = 'rgba(183, 243, 107, 0.2)';
+          for (let a = 0; a < Math.PI * 2; a += Math.PI / 4) {
+            ctx.beginPath();
+            ctx.moveTo(w/2, h/2);
+            ctx.lineTo(w/2 + Math.cos(a) * 120, h/2 + Math.sin(a) * 120);
+            ctx.stroke();
+          }
+        } else if (style === 'retail') {
+          ctx.beginPath();
+          ctx.rect(w * 0.3, h * 0.35, w * 0.4, h * 0.45);
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.arc(w * 0.5, h * 0.35, w * 0.1, Math.PI, 0);
+          ctx.stroke();
+        } else if (style === 'crypto') {
+          const cx = w/2, cy = h/2, r = 60;
+          ctx.beginPath();
+          for (let i = 0; i < 6; i++) {
+            const angle = (i * Math.PI) / 3;
+            const x = cx + r * Math.cos(angle);
+            const y = cy + r * Math.sin(angle);
+            if (i === 0) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
+          }
+          ctx.closePath();
+          ctx.stroke();
+          
+          ctx.beginPath();
+          for (let i = 0; i < 6; i++) {
+            const angle = (i * Math.PI) / 3;
+            ctx.moveTo(cx, cy);
+            ctx.lineTo(cx + r * Math.cos(angle), cy + r * Math.sin(angle));
+          }
+          ctx.stroke();
+        }
+      });
+    }
+    
+    document.querySelectorAll('.portfolio-card').forEach(card => {
+      card.addEventListener('click', () => {
+        setTimeout(() => {
+          const cardCanvas = card.querySelector('canvas');
+          const dCanvas = document.getElementById('dialog-canvas');
+          if (cardCanvas && dCanvas) {
+            dCanvas.dataset.style = cardCanvas.dataset.style;
+            drawPortfolioCanvases();
+          }
+        }, 80);
+      });
+    });
+  </script>
+</body>
+</html>
